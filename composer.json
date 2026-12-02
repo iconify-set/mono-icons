@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/mono-icons",
+    "description": "Mono Icons from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "mono-icons"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/mono-icons"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
